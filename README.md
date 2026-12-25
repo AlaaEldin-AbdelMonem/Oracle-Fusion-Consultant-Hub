@@ -5,6 +5,16 @@
 
 ---
 
+## Payroll case studies
+
+### [01 · Payroll Fast Formula Rounding Trap](HCM-Modules/Payroll/01-Payroll-Fast-Formula-Rounding-Trap/)
+
+Why did payroll pay **44.44** when Excel showed **44.45**? Trace a 5% shift allowance through a 31-day month and check the value that reached `ROUND`.
+
+لماذا ظهر فرق هللة واحدة في بدل الوردية؟ يوضّح المثال أثر ترتيب الضرب والقسمة وتوقيت التقريب في نتيجة مسير الرواتب.
+
+[English PDF](HCM-Modules/Payroll/01-Payroll-Fast-Formula-Rounding-Trap/Auditor_Opens_Excel_ENGLISH.pdf) · [النسخة العربية PDF](HCM-Modules/Payroll/01-Payroll-Fast-Formula-Rounding-Trap/Auditor_Opens_Excel_ARABIC.pdf)
+
 ## 📚 Repository Scope
 This hub focuses on the **Human Capital Management (HCM)** suite and the **Common Technical Foundation** required to run it. It serves as a toolkit for consultants to deploy faster and more securely.
 
