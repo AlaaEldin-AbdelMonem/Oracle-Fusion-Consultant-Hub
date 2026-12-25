@@ -1,6 +1,6 @@
-# 01 · The auditor will open Excel
+# 01 · Payroll Fast Formula Rounding Trap
 
-**Oracle Fusion Payroll · Fast Formula**  
+*The auditor will open Excel*  
 By Alaaeldin Abdelmoneim
 
 [English PDF](Auditor_Opens_Excel_ENGLISH.pdf) · [النسخة العربية PDF](Auditor_Opens_Excel_ARABIC.pdf)
